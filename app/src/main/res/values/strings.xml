@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motivateur</string>
+
+    <!-- Language selection -->
+    <string name="choose_language">Choose your language</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_english">English</string>
+    <string name="continue_btn">Continue</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="category_label">Category</string>
+    <string name="morning_label">Morning</string>
+    <string name="midday_label">Midday</string>
+    <string name="evening_label">Evening</string>
+    <string name="set_time">Set time</string>
+    <string name="save_settings">Save</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- Categories -->
+    <string name="cat_development">Personal development</string>
+    <string name="cat_self_esteem">Self-esteem</string>
+    <string name="cat_stoicism">Stoicism</string>
+    <string name="cat_life_lessons">Morals &amp; life lessons</string>
+    <string name="cat_biblical_wisdom">Biblical wisdom</string>
+
+    <!-- Quote display -->
+    <string name="close">Close</string>
+    <string name="like">Like</string>
+    <string name="favorite">Favorite</string>
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    <string name="liked_quote">Quote liked</string>
+    <string name="notification_channel_name">Daily quotes</string>
+    <string name="notification_channel_desc">Notifications for your daily motivational quotes</string>
+    <string name="notif_title_morning">Good morning ☀️</string>
+    <string name="notif_title_midday">A boost for your day 💪</string>
+    <string name="notif_title_evening">Before you sleep 🌙</string>
+</resources>

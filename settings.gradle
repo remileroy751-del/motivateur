@@ -1,0 +1,2 @@
+rootProject.name = "Motivateur"
+include ':app'

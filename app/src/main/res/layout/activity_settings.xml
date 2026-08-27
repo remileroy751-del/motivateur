@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_title"
+            android:textColor="@color/text_white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/category_label"
+            android:textColor="@color/text_light_grey"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spinner_category"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@color/primary_dark"
+            android:padding="8dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Ligne MATIN -->
+        <include layout="@layout/row_time_slot" android:id="@+id/row_morning" />
+
+        <!-- Ligne MIDI -->
+        <include layout="@layout/row_time_slot" android:id="@+id/row_midday" />
+
+        <!-- Ligne SOIR -->
+        <include layout="@layout/row_time_slot" android:id="@+id/row_evening" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/save_settings"
+            app:cornerRadius="26dp"
+            app:backgroundTint="@color/accent"
+            android:textColor="@color/background_dark"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motivateur</string>
+
+    <string name="choose_language">Choisis ta langue</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_english">English</string>
+    <string name="continue_btn">Continuer</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="category_label">Catégorie</string>
+    <string name="morning_label">Matin</string>
+    <string name="midday_label">Midi</string>
+    <string name="evening_label">Soir</string>
+    <string name="set_time">Régler l\'heure</string>
+    <string name="save_settings">Enregistrer</string>
+    <string name="settings_saved">Paramètres enregistrés</string>
+
+    <string name="cat_development">Développement personnel</string>
+    <string name="cat_self_esteem">Estime de soi</string>
+    <string name="cat_stoicism">Stoïcisme</string>
+    <string name="cat_life_lessons">Morale et leçons de vie</string>
+    <string name="cat_biblical_wisdom">Sagesse biblique</string>
+
+    <string name="close">Fermer</string>
+    <string name="like">J\'aime</string>
+    <string name="favorite">Favori</string>
+    <string name="added_to_favorites">Ajouté aux favoris</string>
+    <string name="removed_from_favorites">Retiré des favoris</string>
+    <string name="liked_quote">Citation aimée</string>
+    <string name="notification_channel_name">Citations quotidiennes</string>
+    <string name="notification_channel_desc">Notifications pour tes citations de motivation quotidiennes</string>
+    <string name="notif_title_morning">Bonjour ☀️</string>
+    <string name="notif_title_midday">Un boost pour ta journée 💪</string>
+    <string name="notif_title_evening">Avant de dormir 🌙</string>
+</resources>
