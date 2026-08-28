@@ -1,131 +1,802 @@
 [
-  {"text":"Le changement commence toujours par une décision, aussi petite soit-elle.","category":"development","moment":"any","bg":0},
-  {"text":"Tu n'as pas besoin d'être parfait pour avancer, seulement d'être en mouvement.","category":"development","moment":"any","bg":1},
-  {"text":"Chaque compétence que tu maîtrises aujourd'hui était une difficulté hier.","category":"development","moment":"any","bg":2},
-  {"text":"Grandir, c'est accepter de te sentir mal à l'aise un peu plus souvent.","category":"development","moment":"any","bg":3},
-  {"text":"La discipline est la façon dont tu prouves à toi-même que tes rêves comptent.","category":"development","moment":"any","bg":4},
-  {"text":"Ce que tu répètes chaque jour devient qui tu es demain.","category":"development","moment":"any","bg":5},
-  {"text":"Ton futur toi te remerciera pour l'effort que tu fournis maintenant.","category":"development","moment":"any","bg":0},
-  {"text":"Progresser de 1% chaque jour suffit pour transformer une vie entière.","category":"development","moment":"any","bg":1},
-  {"text":"L'échec n'est qu'une information sur ce qu'il faut ajuster.","category":"development","moment":"any","bg":2},
-  {"text":"Investir en toi-même est le seul placement qui ne peut jamais être volé.","category":"development","moment":"any","bg":3},
-  {"text":"Ce n'est pas le talent qui fait la différence, c'est la constance.","category":"development","moment":"any","bg":4},
-  {"text":"Apprends un peu, chaque jour, et dans dix ans tu seras méconnaissable.","category":"development","moment":"any","bg":5},
-  {"text":"Les habitudes que tu choisis aujourd'hui dessinent la vie que tu vivras demain.","category":"development","moment":"any","bg":0},
-  {"text":"Sortir de ta zone de confort est le prix d'entrée pour toute évolution.","category":"development","moment":"any","bg":1},
-  {"text":"Tu ne perds jamais vraiment : soit tu gagnes, soit tu apprends.","category":"development","moment":"any","bg":2},
-  {"text":"Ce matin, une nouvelle version de toi-même commence à exister.","category":"development","moment":"morning","bg":3},
-  {"text":"Lève-toi comme si aujourd'hui pouvait tout changer, parce que c'est possible.","category":"development","moment":"morning","bg":4},
-  {"text":"Le monde appartient à ceux qui se lèvent et avancent malgré la fatigue.","category":"development","moment":"morning","bg":5},
-  {"text":"Chaque matin est une page blanche : choisis ce que tu veux y écrire.","category":"development","moment":"morning","bg":0},
-  {"text":"Aujourd'hui ne sera pas parfait, mais il peut être un pas de plus.","category":"development","moment":"morning","bg":1},
-  {"text":"Ce soir, félicite-toi d'avoir essayé, même imparfaitement.","category":"development","moment":"evening","bg":2},
-  {"text":"Le repos fait autant partie du progrès que l'effort.","category":"development","moment":"evening","bg":3},
-  {"text":"Laisse la journée derrière toi ; demain continuera ce que tu as commencé.","category":"development","moment":"evening","bg":4},
-  {"text":"Un esprit qui se repose bien construit de meilleures journées.","category":"development","moment":"evening","bg":5},
-  {"text":"Tu as fait ce que tu as pu avec ce que tu savais : c'est suffisant pour ce soir.","category":"development","moment":"evening","bg":0},
-
-  {"text":"Tu n'as pas à être aimé par tous pour avoir de la valeur.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Ta valeur ne dépend pas de l'opinion de ceux qui ne te connaissent pas vraiment.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"Sois aussi bienveillant envers toi-même que tu l'es envers les autres.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"Tu mérites le même respect que celui que tu offres si facilement aux autres.","category":"self_esteem","moment":"any","bg":4},
-  {"text":"Se comparer aux autres, c'est éteindre sa propre lumière.","category":"self_esteem","moment":"any","bg":5},
-  {"text":"Tu es autorisé à être fier de tes petites victoires.","category":"self_esteem","moment":"any","bg":0},
-  {"text":"Ce n'est pas de l'arrogance que de reconnaître ta propre valeur.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Parler durement de toi-même n'a jamais construit une meilleure version de toi.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"Tu n'as pas besoin de la validation des autres pour être suffisant.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"Personne ne peut te définir mieux que tu ne le fais toi-même.","category":"self_esteem","moment":"any","bg":4},
-  {"text":"Tu as survécu à 100% de tes pires jours : ce n'est pas rien.","category":"self_esteem","moment":"any","bg":5},
-  {"text":"Aime-toi assez pour poser des limites sans culpabilité.","category":"self_esteem","moment":"any","bg":0},
-  {"text":"Ta différence est une force, pas un défaut à corriger.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Le respect de soi commence par arrêter de s'excuser d'exister.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"Tu n'es pas en retard sur ta vie ; tu suis simplement ton propre rythme.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"Regarde-toi dans le miroir ce matin et rappelle-toi : tu comptes.","category":"self_esteem","moment":"morning","bg":4},
-  {"text":"Aujourd'hui, choisis de te parler comme à quelqu'un que tu aimes.","category":"self_esteem","moment":"morning","bg":5},
-  {"text":"Tu commences cette journée déjà digne, sans rien avoir à prouver.","category":"self_esteem","moment":"morning","bg":0},
-  {"text":"Personne d'autre n'a ton regard sur le monde : c'est précieux.","category":"self_esteem","moment":"morning","bg":1},
-  {"text":"Debout, avec la certitude tranquille que tu as ta place ici.","category":"self_esteem","moment":"morning","bg":2},
-  {"text":"Ce soir, pardonne-toi les erreurs que tu ne referais plus.","category":"self_esteem","moment":"evening","bg":3},
-  {"text":"Tu as fait de ton mieux aujourd'hui, et ton mieux suffit.","category":"self_esteem","moment":"evening","bg":4},
-  {"text":"Sois fier de la personne que tu es en train de devenir, doucement.","category":"self_esteem","moment":"evening","bg":5},
-  {"text":"La nuit efface les doutes ; demain, tu recommenceras plus fort.","category":"self_esteem","moment":"evening","bg":0},
-  {"text":"Tu vaux la peine d'être aimé, même les jours où tu doutes de toi.","category":"self_esteem","moment":"evening","bg":1},
-
-  {"text":"Ce n'est pas ce qui t'arrive qui compte, mais ce que tu en fais.","author":"Épictète","category":"stoicism","moment":"any","bg":2},
-  {"text":"Tu as le pouvoir sur ton esprit, non sur les événements extérieurs.","author":"Marc Aurèle","category":"stoicism","moment":"any","bg":3},
-  {"text":"Ne demande pas que les choses arrivent comme tu le souhaites ; souhaite qu'elles arrivent comme elles arrivent.","author":"Épictète","category":"stoicism","moment":"any","bg":4},
-  {"text":"Celui qui craint la mort ne profitera jamais vraiment de la vie.","author":"Sénèque","category":"stoicism","moment":"any","bg":5},
-  {"text":"L'obstacle sur le chemin devient le chemin.","author":"Marc Aurèle","category":"stoicism","moment":"any","bg":0},
-  {"text":"Nous souffrons plus souvent en imagination qu'en réalité.","author":"Sénèque","category":"stoicism","moment":"any","bg":1},
-  {"text":"La richesse véritable consiste à désirer peu.","author":"Épictète","category":"stoicism","moment":"any","bg":2},
-  {"text":"Maîtrise tes jugements, et tu maîtriseras ta paix intérieure.","author":"Marc Aurèle","category":"stoicism","moment":"any","bg":3},
-  {"text":"Ce qui dépend de toi mérite ton énergie ; le reste mérite ton détachement.","author":"Épictète","category":"stoicism","moment":"any","bg":4},
-  {"text":"Un homme sage porte en lui toutes ses richesses.","author":"Sénèque","category":"stoicism","moment":"any","bg":5},
-  {"text":"La vertu est le seul bien qui ne puisse jamais t'être retiré.","author":"Pensée stoïcienne","category":"stoicism","moment":"any","bg":0},
-  {"text":"Accepte ce que tu ne peux changer avec la même sérénité que ce que tu choisis.","author":"Marc Aurèle","category":"stoicism","moment":"any","bg":1},
-  {"text":"Ce n'est pas parce que les choses sont difficiles que nous n'osons pas ; c'est parce que nous n'osons pas qu'elles sont difficiles.","author":"Sénèque","category":"stoicism","moment":"any","bg":2},
-  {"text":"Le temps perdu ne se rattrape jamais ; utilise chaque instant avec intention.","author":"Sénèque","category":"stoicism","moment":"any","bg":3},
-  {"text":"La tranquillité de l'âme vient de renoncer à contrôler ce qui ne t'appartient pas.","author":"Épictète","category":"stoicism","moment":"any","bg":4},
-  {"text":"Dès le réveil, demande-toi : que dépend réellement de moi aujourd'hui ?","author":"Épictète","category":"stoicism","moment":"morning","bg":5},
-  {"text":"Commence la journée en acceptant qu'elle contiendra des obstacles, et qu'ils feront de toi quelqu'un de plus fort.","author":"Marc Aurèle","category":"stoicism","moment":"morning","bg":0},
-  {"text":"Chaque matin est une occasion de choisir la vertu plutôt que le confort.","author":"Pensée stoïcienne","category":"stoicism","moment":"morning","bg":1},
-  {"text":"Prépare ton esprit à la difficulté, ainsi rien ne pourra te surprendre.","author":"Sénèque","category":"stoicism","moment":"morning","bg":2},
-  {"text":"Aujourd'hui, agis selon ta raison, non selon tes humeurs.","author":"Marc Aurèle","category":"stoicism","moment":"morning","bg":3},
-  {"text":"Ce soir, examine ta journée sans complaisance ni sévérité excessive.","author":"Sénèque","category":"stoicism","moment":"evening","bg":4},
-  {"text":"La paix du soir vient de savoir que tu as agi selon tes valeurs.","author":"Pensée stoïcienne","category":"stoicism","moment":"evening","bg":5},
-  {"text":"Laisse partir ce que tu ne contrôles plus ; le sommeil appartient à ceux qui lâchent prise.","author":"Épictète","category":"stoicism","moment":"evening","bg":0},
-  {"text":"Un esprit stoïque se repose, car il sait qu'il a fait ce qui dépendait de lui.","author":"Marc Aurèle","category":"stoicism","moment":"evening","bg":1},
-  {"text":"Avant de dormir, demande-toi ce que tu as appris, non ce que tu as raté.","author":"Sénèque","category":"stoicism","moment":"evening","bg":2},
-
-  {"text":"On ne récolte jamais que ce que l'on a pris le temps de semer.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"La patience transforme les obstacles en leçons.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"Un mensonge peut te sauver un instant, une vérité te libère pour toujours.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"La générosité n'appauvrit jamais celui qui la pratique sincèrement.","category":"life_lessons","moment":"any","bg":0},
-  {"text":"Le respect se donne d'abord, il ne se réclame pas.","category":"life_lessons","moment":"any","bg":1},
-  {"text":"On reconnaît un ami à la façon dont il te traite quand tu n'as rien à offrir.","category":"life_lessons","moment":"any","bg":2},
-  {"text":"La vraie richesse se mesure à ce que l'on peut donner sans se ruiner.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"Le pardon libère davantage celui qui pardonne que celui qui est pardonné.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"On apprend plus de ses échecs que de ses succès, à condition de vouloir regarder.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"La sagesse commence le jour où l'on arrête de vouloir avoir toujours raison.","category":"life_lessons","moment":"any","bg":0},
-  {"text":"Ce que l'on donne avec le cœur revient toujours, sous une forme ou une autre.","category":"life_lessons","moment":"any","bg":1},
-  {"text":"Il vaut mieux une vérité qui dérange qu'un mensonge qui rassure.","category":"life_lessons","moment":"any","bg":2},
-  {"text":"La patience est une leçon que la vie enseigne à ceux qui refusent de l'écouter deux fois.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"On ne change pas les gens, on choisit qui on laisse entrer dans sa vie.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"Le temps révèle toujours qui était sincère.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"Aujourd'hui, choisis d'être la personne que tu voudrais croiser sur ta route.","category":"life_lessons","moment":"morning","bg":0},
-  {"text":"Chaque journée est une occasion de corriger une erreur d'hier.","category":"life_lessons","moment":"morning","bg":1},
-  {"text":"Sème aujourd'hui la gentillesse que tu voudrais récolter demain.","category":"life_lessons","moment":"morning","bg":2},
-  {"text":"Commence ta journée en te souvenant que chacun mène un combat que tu ne vois pas.","category":"life_lessons","moment":"morning","bg":3},
-  {"text":"Ce matin, choisis la patience avant même d'en avoir besoin.","category":"life_lessons","moment":"morning","bg":4},
-  {"text":"Ce soir, demande-toi qui tu as aidé aujourd'hui, même modestement.","category":"life_lessons","moment":"evening","bg":5},
-  {"text":"La journée qui s'achève t'a appris quelque chose : cherche quoi.","category":"life_lessons","moment":"evening","bg":0},
-  {"text":"Avant de dormir, pardonne à ceux qui t'ont blessé, pour ta propre paix.","category":"life_lessons","moment":"evening","bg":1},
-  {"text":"La nuit efface les rancunes utiles à personne.","category":"life_lessons","moment":"evening","bg":2},
-  {"text":"Ce que tu as donné aujourd'hui sans rien attendre restera, bien après l'oubli du reste.","category":"life_lessons","moment":"evening","bg":3},
-
-  {"text":"La joie du cœur est un remède, mais un esprit abattu dessèche les os.","author":"Proverbes 17:22","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"Ne t'inquiète de rien ; dépose tes soucis dans la prière, et la paix te gardera.","author":"Philippiens 4:6-7","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"Celui qui attend le Seigneur renouvelle ses forces comme l'aigle qui prend son envol.","author":"Ésaïe 40:31","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"L'amour patiente, il ne cherche pas son propre intérêt.","author":"1 Corinthiens 13","category":"biblical_wisdom","moment":"any","bg":1},
-  {"text":"Confie ton chemin, et tes projets s'affermiront.","author":"Proverbes 16:3","category":"biblical_wisdom","moment":"any","bg":2},
-  {"text":"Ne crains rien, car une présence fidèle marche avec toi où que tu ailles.","author":"Josué 1:9","category":"biblical_wisdom","moment":"any","bg":3},
-  {"text":"Un cœur reconnaissant trouve la paix même au milieu des épreuves.","author":"1 Thessaloniciens 5:18","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"La sagesse commence par l'humilité de reconnaître ce que l'on ignore.","author":"Proverbes 9:10","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"Ce n'est pas par la force, mais par la douceur que l'on gagne un cœur.","author":"Proverbes 15:1","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"Tout ce qui est vrai, tout ce qui est juste, arrête ta pensée là-dessus.","author":"Philippiens 4:8","category":"biblical_wisdom","moment":"any","bg":1},
-  {"text":"La foi donne du poids à ce que l'on espère encore ne pas voir.","author":"Hébreux 11:1","category":"biblical_wisdom","moment":"any","bg":2},
-  {"text":"Un ami aime en tout temps, surtout dans les jours difficiles.","author":"Proverbes 17:17","category":"biblical_wisdom","moment":"any","bg":3},
-  {"text":"Ce que l'on sème avec patience se récolte en son temps.","author":"Galates 6:9","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"La lumière brille davantage lorsque la nuit est la plus sombre.","author":"Jean 1:5","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"Rends grâce en toute chose, car chaque saison a sa raison d'être.","author":"Ecclésiaste","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"Chaque matin, une compassion nouvelle se renouvelle, aussi fidèle que le lever du jour.","author":"Lamentations 3:22-23","category":"biblical_wisdom","moment":"morning","bg":1},
-  {"text":"Ce jour a été fait pour être vécu avec joie et gratitude.","author":"Psaume 118:24","category":"biblical_wisdom","moment":"morning","bg":2},
-  {"text":"Que ton premier geste ce matin soit de rendre grâce pour la vie qui t'est donnée.","author":"Psaume 92:2","category":"biblical_wisdom","moment":"morning","bg":3},
-  {"text":"Marche aujourd'hui avec la certitude tranquille que tu n'es jamais seul.","author":"Deutéronome 31:6","category":"biblical_wisdom","moment":"morning","bg":4},
-  {"text":"Que ta force se renouvelle ce matin comme la rosée sur l'herbe.","author":"Psaume 143:8","category":"biblical_wisdom","moment":"morning","bg":5},
-  {"text":"Je me couche et je m'endors en paix, car une présence veille sur moi.","author":"Psaume 4:9","category":"biblical_wisdom","moment":"evening","bg":0},
-  {"text":"Remets ta nuit entre de bonnes mains, et le repos viendra plus facilement.","author":"Psaume 127:2","category":"biblical_wisdom","moment":"evening","bg":1},
-  {"text":"Le soir, dépose le poids du jour ; il n'est pas fait pour être porté jusqu'au matin.","author":"Matthieu 6:34","category":"biblical_wisdom","moment":"evening","bg":2},
-  {"text":"Que la paix qui dépasse toute compréhension garde ton cœur cette nuit.","author":"Philippiens 4:7","category":"biblical_wisdom","moment":"evening","bg":3},
-  {"text":"Avant de dormir, compte les grâces reçues plutôt que les soucis accumulés.","author":"Psaume 103","category":"biblical_wisdom","moment":"evening","bg":4}
+  {
+    "text": "Le changement commence toujours par une décision, aussi petite soit-elle.",
+    "category": "development",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Tu n'as pas besoin d'être parfait pour avancer, seulement d'être en mouvement.",
+    "category": "development",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Chaque compétence que tu maîtrises aujourd'hui était une difficulté hier.",
+    "category": "development",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Grandir, c'est accepter de te sentir mal à l'aise un peu plus souvent.",
+    "category": "development",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "La discipline est la façon dont tu prouves à toi-même que tes rêves comptent.",
+    "category": "development",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "Ce que tu répètes chaque jour devient qui tu es demain.",
+    "category": "development",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Ton futur toi te remerciera pour l'effort que tu fournis maintenant.",
+    "category": "development",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Progresser de 1% chaque jour suffit pour transformer une vie entière.",
+    "category": "development",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "L'échec n'est qu'une information sur ce qu'il faut ajuster.",
+    "category": "development",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Investir en toi-même est le seul placement qui ne peut jamais être volé.",
+    "category": "development",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Ce n'est pas le talent qui fait la différence, c'est la constance.",
+    "category": "development",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Apprends un peu, chaque jour, et dans dix ans tu seras méconnaissable.",
+    "category": "development",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Les habitudes que tu choisis aujourd'hui dessinent la vie que tu vivras demain.",
+    "category": "development",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "Sortir de ta zone de confort est le prix d'entrée pour toute évolution.",
+    "category": "development",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Tu ne perds jamais vraiment : soit tu gagnes, soit tu apprends.",
+    "category": "development",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Ce matin, une nouvelle version de toi-même commence à exister.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 0
+  },
+  {
+    "text": "Lève-toi comme si aujourd'hui pouvait tout changer, parce que c'est possible.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 1
+  },
+  {
+    "text": "Le monde appartient à ceux qui se lèvent et avancent malgré la fatigue.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 2
+  },
+  {
+    "text": "Chaque matin est une page blanche : choisis ce que tu veux y écrire.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 3
+  },
+  {
+    "text": "Aujourd'hui ne sera pas parfait, mais il peut être un pas de plus.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 4
+  },
+  {
+    "text": "Ce soir, félicite-toi d'avoir essayé, même imparfaitement.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 5
+  },
+  {
+    "text": "Le repos fait autant partie du progrès que l'effort.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 6
+  },
+  {
+    "text": "Laisse la journée derrière toi ; demain continuera ce que tu as commencé.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 7
+  },
+  {
+    "text": "Un esprit qui se repose bien construit de meilleures journées.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 8
+  },
+  {
+    "text": "Tu as fait ce que tu as pu avec ce que tu savais : c'est suffisant pour ce soir.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 9
+  },
+  {
+    "text": "Tu n'as pas à être aimé par tous pour avoir de la valeur.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Ta valeur ne dépend pas de l'opinion de ceux qui ne te connaissent pas vraiment.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Sois aussi bienveillant envers toi-même que tu l'es envers les autres.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "Tu mérites le même respect que celui que tu offres si facilement aux autres.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Se comparer aux autres, c'est éteindre sa propre lumière.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Tu es autorisé à être fier de tes petites victoires.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Ce n'est pas de l'arrogance que de reconnaître ta propre valeur.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Parler durement de toi-même n'a jamais construit une meilleure version de toi.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Tu n'as pas besoin de la validation des autres pour être suffisant.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Personne ne peut te définir mieux que tu ne le fais toi-même.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "Tu as survécu à 100% de tes pires jours : ce n'est pas rien.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Aime-toi assez pour poser des limites sans culpabilité.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Ta différence est une force, pas un défaut à corriger.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "Le respect de soi commence par arrêter de s'excuser d'exister.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Tu n'es pas en retard sur ta vie ; tu suis simplement ton propre rythme.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Regarde-toi dans le miroir ce matin et rappelle-toi : tu comptes.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 10
+  },
+  {
+    "text": "Aujourd'hui, choisis de te parler comme à quelqu'un que tu aimes.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 11
+  },
+  {
+    "text": "Tu commences cette journée déjà digne, sans rien avoir à prouver.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 12
+  },
+  {
+    "text": "Personne d'autre n'a ton regard sur le monde : c'est précieux.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 13
+  },
+  {
+    "text": "Debout, avec la certitude tranquille que tu as ta place ici.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 14
+  },
+  {
+    "text": "Ce soir, pardonne-toi les erreurs que tu ne referais plus.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 0
+  },
+  {
+    "text": "Tu as fait de ton mieux aujourd'hui, et ton mieux suffit.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 1
+  },
+  {
+    "text": "Sois fier de la personne que tu es en train de devenir, doucement.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 2
+  },
+  {
+    "text": "La nuit efface les doutes ; demain, tu recommenceras plus fort.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 3
+  },
+  {
+    "text": "Tu vaux la peine d'être aimé, même les jours où tu doutes de toi.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 4
+  },
+  {
+    "text": "Ce n'est pas ce qui t'arrive qui compte, mais ce que tu en fais.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Tu as le pouvoir sur ton esprit, non sur les événements extérieurs.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Ne demande pas que les choses arrivent comme tu le souhaites ; souhaite qu'elles arrivent comme elles arrivent.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "Celui qui craint la mort ne profitera jamais vraiment de la vie.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "L'obstacle sur le chemin devient le chemin.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Nous souffrons plus souvent en imagination qu'en réalité.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "La richesse véritable consiste à désirer peu.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Maîtrise tes jugements, et tu maîtriseras ta paix intérieure.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "Ce qui dépend de toi mérite ton énergie ; le reste mérite ton détachement.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Un homme sage porte en lui toutes ses richesses.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "La vertu est le seul bien qui ne puisse jamais t'être retiré.",
+    "author": "Pensée stoïcienne",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Accepte ce que tu ne peux changer avec la même sérénité que ce que tu choisis.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas ; c'est parce que nous n'osons pas qu'elles sont difficiles.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Le temps perdu ne se rattrape jamais ; utilise chaque instant avec intention.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "La tranquillité de l'âme vient de renoncer à contrôler ce qui ne t'appartient pas.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "Dès le réveil, demande-toi : que dépend réellement de moi aujourd'hui ?",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 5
+  },
+  {
+    "text": "Commence la journée en acceptant qu'elle contiendra des obstacles, et qu'ils feront de toi quelqu'un de plus fort.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 6
+  },
+  {
+    "text": "Chaque matin est une occasion de choisir la vertu plutôt que le confort.",
+    "author": "Pensée stoïcienne",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 7
+  },
+  {
+    "text": "Prépare ton esprit à la difficulté, ainsi rien ne pourra te surprendre.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 8
+  },
+  {
+    "text": "Aujourd'hui, agis selon ta raison, non selon tes humeurs.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 9
+  },
+  {
+    "text": "Ce soir, examine ta journée sans complaisance ni sévérité excessive.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 10
+  },
+  {
+    "text": "La paix du soir vient de savoir que tu as agi selon tes valeurs.",
+    "author": "Pensée stoïcienne",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 11
+  },
+  {
+    "text": "Laisse partir ce que tu ne contrôles plus ; le sommeil appartient à ceux qui lâchent prise.",
+    "author": "Épictète",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 12
+  },
+  {
+    "text": "Un esprit stoïque se repose, car il sait qu'il a fait ce qui dépendait de lui.",
+    "author": "Marc Aurèle",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 13
+  },
+  {
+    "text": "Avant de dormir, demande-toi ce que tu as appris, non ce que tu as raté.",
+    "author": "Sénèque",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 14
+  },
+  {
+    "text": "On ne récolte jamais que ce que l'on a pris le temps de semer.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "La patience transforme les obstacles en leçons.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Un mensonge peut te sauver un instant, une vérité te libère pour toujours.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "La générosité n'appauvrit jamais celui qui la pratique sincèrement.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Le respect se donne d'abord, il ne se réclame pas.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "On reconnaît un ami à la façon dont il te traite quand tu n'as rien à offrir.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "La vraie richesse se mesure à ce que l'on peut donner sans se ruiner.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Le pardon libère davantage celui qui pardonne que celui qui est pardonné.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "On apprend plus de ses échecs que de ses succès, à condition de vouloir regarder.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "La sagesse commence le jour où l'on arrête de vouloir avoir toujours raison.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Ce que l'on donne avec le cœur revient toujours, sous une forme ou une autre.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Il vaut mieux une vérité qui dérange qu'un mensonge qui rassure.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "La patience est une leçon que la vie enseigne à ceux qui refusent de l'écouter deux fois.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "On ne change pas les gens, on choisit qui on laisse entrer dans sa vie.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Le temps révèle toujours qui était sincère.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Aujourd'hui, choisis d'être la personne que tu voudrais croiser sur ta route.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 0
+  },
+  {
+    "text": "Chaque journée est une occasion de corriger une erreur d'hier.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 1
+  },
+  {
+    "text": "Sème aujourd'hui la gentillesse que tu voudrais récolter demain.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 2
+  },
+  {
+    "text": "Commence ta journée en te souvenant que chacun mène un combat que tu ne vois pas.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 3
+  },
+  {
+    "text": "Ce matin, choisis la patience avant même d'en avoir besoin.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 4
+  },
+  {
+    "text": "Ce soir, demande-toi qui tu as aidé aujourd'hui, même modestement.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 5
+  },
+  {
+    "text": "La journée qui s'achève t'a appris quelque chose : cherche quoi.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 6
+  },
+  {
+    "text": "Avant de dormir, pardonne à ceux qui t'ont blessé, pour ta propre paix.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 7
+  },
+  {
+    "text": "La nuit efface les rancunes utiles à personne.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 8
+  },
+  {
+    "text": "Ce que tu as donné aujourd'hui sans rien attendre restera, bien après l'oubli du reste.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 9
+  },
+  {
+    "text": "La joie du cœur est un remède, mais un esprit abattu dessèche les os.",
+    "author": "Proverbes 17:22",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Ne t'inquiète de rien ; dépose tes soucis dans la prière, et la paix te gardera.",
+    "author": "Philippiens 4:6-7",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Celui qui attend le Seigneur renouvelle ses forces comme l'aigle qui prend son envol.",
+    "author": "Ésaïe 40:31",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "L'amour patiente, il ne cherche pas son propre intérêt.",
+    "author": "1 Corinthiens 13",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Confie ton chemin, et tes projets s'affermiront.",
+    "author": "Proverbes 16:3",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Ne crains rien, car une présence fidèle marche avec toi où que tu ailles.",
+    "author": "Josué 1:9",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Un cœur reconnaissant trouve la paix même au milieu des épreuves.",
+    "author": "1 Thessaloniciens 5:18",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "La sagesse commence par l'humilité de reconnaître ce que l'on ignore.",
+    "author": "Proverbes 9:10",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Ce n'est pas par la force, mais par la douceur que l'on gagne un cœur.",
+    "author": "Proverbes 15:1",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Tout ce qui est vrai, tout ce qui est juste, arrête ta pensée là-dessus.",
+    "author": "Philippiens 4:8",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "La foi donne du poids à ce que l'on espère encore ne pas voir.",
+    "author": "Hébreux 11:1",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Un ami aime en tout temps, surtout dans les jours difficiles.",
+    "author": "Proverbes 17:17",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Ce que l'on sème avec patience se récolte en son temps.",
+    "author": "Galates 6:9",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "La lumière brille davantage lorsque la nuit est la plus sombre.",
+    "author": "Jean 1:5",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Rends grâce en toute chose, car chaque saison a sa raison d'être.",
+    "author": "Ecclésiaste",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Chaque matin, une compassion nouvelle se renouvelle, aussi fidèle que le lever du jour.",
+    "author": "Lamentations 3:22-23",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 10
+  },
+  {
+    "text": "Ce jour a été fait pour être vécu avec joie et gratitude.",
+    "author": "Psaume 118:24",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 11
+  },
+  {
+    "text": "Que ton premier geste ce matin soit de rendre grâce pour la vie qui t'est donnée.",
+    "author": "Psaume 92:2",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 12
+  },
+  {
+    "text": "Marche aujourd'hui avec la certitude tranquille que tu n'es jamais seul.",
+    "author": "Deutéronome 31:6",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 13
+  },
+  {
+    "text": "Que ta force se renouvelle ce matin comme la rosée sur l'herbe.",
+    "author": "Psaume 143:8",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 14
+  },
+  {
+    "text": "Je me couche et je m'endors en paix, car une présence veille sur moi.",
+    "author": "Psaume 4:9",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 0
+  },
+  {
+    "text": "Remets ta nuit entre de bonnes mains, et le repos viendra plus facilement.",
+    "author": "Psaume 127:2",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 1
+  },
+  {
+    "text": "Le soir, dépose le poids du jour ; il n'est pas fait pour être porté jusqu'au matin.",
+    "author": "Matthieu 6:34",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 2
+  },
+  {
+    "text": "Que la paix qui dépasse toute compréhension garde ton cœur cette nuit.",
+    "author": "Philippiens 4:7",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 3
+  },
+  {
+    "text": "Avant de dormir, compte les grâces reçues plutôt que les soucis accumulés.",
+    "author": "Psaume 103",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 4
+  }
 ]

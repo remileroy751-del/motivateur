@@ -59,4 +59,17 @@ class PreferencesManager(context: Context) {
     fun setSlotMinutes(slot: TimeSlot, minutes: Int) {
         prefs.edit().putInt("time_${slot.key}", minutes).apply()
     }
+
+    /**
+     * Citation "en attente" : déclenchée par l'alarme pendant que le téléphone était verrouillé,
+     * mais pas encore affichée. Elle ne sera montrée qu'au moment du vrai déverrouillage.
+     */
+    var pendingQuoteId: Long
+        get() = prefs.getLong("pending_quote_id", -1L)
+        set(value) = prefs.edit().putLong("pending_quote_id", value).apply()
+
+    /** Id de la notification associée à la citation en attente, pour pouvoir l'annuler après affichage. */
+    var pendingNotificationId: Int
+        get() = prefs.getInt("pending_notification_id", -1)
+        set(value) = prefs.edit().putInt("pending_notification_id", value).apply()
 }

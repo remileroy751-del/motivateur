@@ -21,7 +21,10 @@ class QuoteDisplayActivity : AppCompatActivity() {
 
     private val backgroundDrawables = listOf(
         R.drawable.quote_bg_0, R.drawable.quote_bg_1, R.drawable.quote_bg_2,
-        R.drawable.quote_bg_3, R.drawable.quote_bg_4, R.drawable.quote_bg_5
+        R.drawable.quote_bg_3, R.drawable.quote_bg_4, R.drawable.quote_bg_5,
+        R.drawable.quote_bg_6, R.drawable.quote_bg_7, R.drawable.quote_bg_8,
+        R.drawable.quote_bg_9, R.drawable.quote_bg_10, R.drawable.quote_bg_11,
+        R.drawable.quote_bg_12, R.drawable.quote_bg_13, R.drawable.quote_bg_14
     )
 
     override fun attachBaseContext(newBase: Context) {
@@ -39,6 +42,7 @@ class QuoteDisplayActivity : AppCompatActivity() {
         val quoteId = intent.getLongExtra(QuoteAlarmReceiver.EXTRA_QUOTE_ID, -1L)
         if (quoteId != -1L) {
             loadQuote(quoteId)
+            clearPendingIfMatches(quoteId)
         }
 
         binding.btnClose.setOnClickListener { finish() }
@@ -92,6 +96,15 @@ class QuoteDisplayActivity : AppCompatActivity() {
             val quote = dao.getById(id)
             currentQuote = quote
             quote?.let { bindQuote(it) }
+        }
+    }
+
+    /** Si cette citation était marquée "en attente", on nettoie le drapeau (ex: ouverture via tap manuel sur la notif). */
+    private fun clearPendingIfMatches(quoteId: Long) {
+        val prefs = PreferencesManager(this)
+        if (prefs.pendingQuoteId == quoteId) {
+            prefs.pendingQuoteId = -1L
+            prefs.pendingNotificationId = -1
         }
     }
 

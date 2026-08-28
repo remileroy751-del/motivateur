@@ -1,131 +1,802 @@
 [
-  {"text":"Change always starts with a decision, no matter how small.","category":"development","moment":"any","bg":0},
-  {"text":"You don't need to be perfect to move forward, only in motion.","category":"development","moment":"any","bg":1},
-  {"text":"Every skill you master today was once a struggle yesterday.","category":"development","moment":"any","bg":2},
-  {"text":"Growth means agreeing to feel uncomfortable a little more often.","category":"development","moment":"any","bg":3},
-  {"text":"Discipline is how you prove to yourself that your dreams matter.","category":"development","moment":"any","bg":4},
-  {"text":"What you repeat every day becomes who you are tomorrow.","category":"development","moment":"any","bg":5},
-  {"text":"Your future self will thank you for the effort you put in now.","category":"development","moment":"any","bg":0},
-  {"text":"A 1% improvement each day is enough to transform an entire life.","category":"development","moment":"any","bg":1},
-  {"text":"Failure is only information about what needs adjusting.","category":"development","moment":"any","bg":2},
-  {"text":"Investing in yourself is the one asset that can never be stolen.","category":"development","moment":"any","bg":3},
-  {"text":"It's not talent that makes the difference, it's consistency.","category":"development","moment":"any","bg":4},
-  {"text":"Learn a little every day, and in ten years you'll be unrecognizable.","category":"development","moment":"any","bg":5},
-  {"text":"The habits you choose today shape the life you'll live tomorrow.","category":"development","moment":"any","bg":0},
-  {"text":"Stepping outside your comfort zone is the entry price for any growth.","category":"development","moment":"any","bg":1},
-  {"text":"You never really lose: either you win, or you learn.","category":"development","moment":"any","bg":2},
-  {"text":"This morning, a new version of you begins to exist.","category":"development","moment":"morning","bg":3},
-  {"text":"Get up as if today could change everything, because it can.","category":"development","moment":"morning","bg":4},
-  {"text":"The world belongs to those who rise and move forward despite the fatigue.","category":"development","moment":"morning","bg":5},
-  {"text":"Every morning is a blank page: choose what you want to write on it.","category":"development","moment":"morning","bg":0},
-  {"text":"Today won't be perfect, but it can be one more step forward.","category":"development","moment":"morning","bg":1},
-  {"text":"Tonight, give yourself credit for trying, even imperfectly.","category":"development","moment":"evening","bg":2},
-  {"text":"Rest is as much a part of progress as effort is.","category":"development","moment":"evening","bg":3},
-  {"text":"Leave the day behind you; tomorrow will continue what you started.","category":"development","moment":"evening","bg":4},
-  {"text":"A well-rested mind builds better days.","category":"development","moment":"evening","bg":5},
-  {"text":"You did what you could with what you knew: that's enough for tonight.","category":"development","moment":"evening","bg":0},
-
-  {"text":"You don't have to be liked by everyone to have worth.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Your value doesn't depend on the opinion of those who don't truly know you.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"Be as kind to yourself as you are to others.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"You deserve the same respect you so easily give to others.","category":"self_esteem","moment":"any","bg":4},
-  {"text":"Comparing yourself to others only dims your own light.","category":"self_esteem","moment":"any","bg":5},
-  {"text":"You're allowed to be proud of your small wins.","category":"self_esteem","moment":"any","bg":0},
-  {"text":"Recognizing your own worth isn't arrogance.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Speaking harshly to yourself has never built a better version of you.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"You don't need others' approval to be enough.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"No one can define you better than you define yourself.","category":"self_esteem","moment":"any","bg":4},
-  {"text":"You've survived 100% of your worst days: that's not nothing.","category":"self_esteem","moment":"any","bg":5},
-  {"text":"Love yourself enough to set boundaries without guilt.","category":"self_esteem","moment":"any","bg":0},
-  {"text":"Your difference is a strength, not a flaw to fix.","category":"self_esteem","moment":"any","bg":1},
-  {"text":"Self-respect begins when you stop apologizing for existing.","category":"self_esteem","moment":"any","bg":2},
-  {"text":"You're not behind in life; you're simply on your own timeline.","category":"self_esteem","moment":"any","bg":3},
-  {"text":"Look in the mirror this morning and remember: you matter.","category":"self_esteem","moment":"morning","bg":4},
-  {"text":"Today, choose to speak to yourself like someone you love.","category":"self_esteem","moment":"morning","bg":5},
-  {"text":"You begin this day already worthy, with nothing to prove.","category":"self_esteem","moment":"morning","bg":0},
-  {"text":"No one else sees the world the way you do: that's precious.","category":"self_esteem","moment":"morning","bg":1},
-  {"text":"Stand up with the quiet certainty that you belong here.","category":"self_esteem","moment":"morning","bg":2},
-  {"text":"Tonight, forgive yourself for mistakes you wouldn't repeat.","category":"self_esteem","moment":"evening","bg":3},
-  {"text":"You did your best today, and your best is enough.","category":"self_esteem","moment":"evening","bg":4},
-  {"text":"Be proud of the person you're slowly becoming.","category":"self_esteem","moment":"evening","bg":5},
-  {"text":"Night erases doubt; tomorrow, you'll begin again stronger.","category":"self_esteem","moment":"evening","bg":0},
-  {"text":"You are worth loving, even on the days you doubt yourself.","category":"self_esteem","moment":"evening","bg":1},
-
-  {"text":"It's not what happens to you that matters, but what you make of it.","author":"Epictetus","category":"stoicism","moment":"any","bg":2},
-  {"text":"You have power over your mind, not over outside events.","author":"Marcus Aurelius","category":"stoicism","moment":"any","bg":3},
-  {"text":"Don't seek for things to happen the way you want; wish for them to happen as they do.","author":"Epictetus","category":"stoicism","moment":"any","bg":4},
-  {"text":"He who fears death will never truly enjoy life.","author":"Seneca","category":"stoicism","moment":"any","bg":5},
-  {"text":"The obstacle in the path becomes the path.","author":"Marcus Aurelius","category":"stoicism","moment":"any","bg":0},
-  {"text":"We suffer more often in imagination than in reality.","author":"Seneca","category":"stoicism","moment":"any","bg":1},
-  {"text":"True wealth consists in desiring little.","author":"Epictetus","category":"stoicism","moment":"any","bg":2},
-  {"text":"Master your judgments, and you master your inner peace.","author":"Marcus Aurelius","category":"stoicism","moment":"any","bg":3},
-  {"text":"What depends on you deserves your energy; the rest deserves your detachment.","author":"Epictetus","category":"stoicism","moment":"any","bg":4},
-  {"text":"A wise man carries all his riches within himself.","author":"Seneca","category":"stoicism","moment":"any","bg":5},
-  {"text":"Virtue is the one good that can never be taken from you.","author":"Stoic thought","category":"stoicism","moment":"any","bg":0},
-  {"text":"Accept what you cannot change with the same calm as what you choose.","author":"Marcus Aurelius","category":"stoicism","moment":"any","bg":1},
-  {"text":"It is not because things are difficult that we dare not; it is because we dare not that they are difficult.","author":"Seneca","category":"stoicism","moment":"any","bg":2},
-  {"text":"Lost time is never recovered; use every moment with intention.","author":"Seneca","category":"stoicism","moment":"any","bg":3},
-  {"text":"Peace of mind comes from giving up control over what isn't yours.","author":"Epictetus","category":"stoicism","moment":"any","bg":4},
-  {"text":"As soon as you wake, ask yourself: what actually depends on me today?","author":"Epictetus","category":"stoicism","moment":"morning","bg":5},
-  {"text":"Begin the day accepting it will hold obstacles, and they will make you stronger.","author":"Marcus Aurelius","category":"stoicism","moment":"morning","bg":0},
-  {"text":"Every morning is a chance to choose virtue over comfort.","author":"Stoic thought","category":"stoicism","moment":"morning","bg":1},
-  {"text":"Prepare your mind for difficulty, so nothing can catch you off guard.","author":"Seneca","category":"stoicism","moment":"morning","bg":2},
-  {"text":"Today, act according to reason, not according to mood.","author":"Marcus Aurelius","category":"stoicism","moment":"morning","bg":3},
-  {"text":"Tonight, examine your day without indulgence or excessive harshness.","author":"Seneca","category":"stoicism","moment":"evening","bg":4},
-  {"text":"Evening peace comes from knowing you acted according to your values.","author":"Stoic thought","category":"stoicism","moment":"evening","bg":5},
-  {"text":"Let go of what you no longer control; sleep belongs to those who release their grip.","author":"Epictetus","category":"stoicism","moment":"evening","bg":0},
-  {"text":"A Stoic mind rests, knowing it did what depended on it.","author":"Marcus Aurelius","category":"stoicism","moment":"evening","bg":1},
-  {"text":"Before sleeping, ask what you learned, not what you failed at.","author":"Seneca","category":"stoicism","moment":"evening","bg":2},
-
-  {"text":"You only ever reap what you took the time to sow.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"Patience turns obstacles into lessons.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"A lie may save you for a moment, a truth frees you forever.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"Generosity never impoverishes those who practice it sincerely.","category":"life_lessons","moment":"any","bg":0},
-  {"text":"Respect is given first, it isn't demanded.","category":"life_lessons","moment":"any","bg":1},
-  {"text":"You recognize a friend by how they treat you when you have nothing to offer.","category":"life_lessons","moment":"any","bg":2},
-  {"text":"True wealth is measured by what you can give without ruining yourself.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"Forgiveness frees the one who forgives more than the one forgiven.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"You learn more from failure than success, if you're willing to look.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"Wisdom begins the day you stop needing to always be right.","category":"life_lessons","moment":"any","bg":0},
-  {"text":"What you give from the heart always comes back, in some form.","category":"life_lessons","moment":"any","bg":1},
-  {"text":"An uncomfortable truth beats a comforting lie.","category":"life_lessons","moment":"any","bg":2},
-  {"text":"Patience is a lesson life teaches those who refuse to listen the first time.","category":"life_lessons","moment":"any","bg":3},
-  {"text":"You can't change people; you choose who you let into your life.","category":"life_lessons","moment":"any","bg":4},
-  {"text":"Time always reveals who was sincere.","category":"life_lessons","moment":"any","bg":5},
-  {"text":"Today, choose to be the person you'd want to meet on your path.","category":"life_lessons","moment":"morning","bg":0},
-  {"text":"Every day is a chance to correct yesterday's mistake.","category":"life_lessons","moment":"morning","bg":1},
-  {"text":"Sow today the kindness you'd like to harvest tomorrow.","category":"life_lessons","moment":"morning","bg":2},
-  {"text":"Start your day remembering everyone is fighting a battle you can't see.","category":"life_lessons","moment":"morning","bg":3},
-  {"text":"This morning, choose patience before you even need it.","category":"life_lessons","moment":"morning","bg":4},
-  {"text":"Tonight, ask who you helped today, however modestly.","category":"life_lessons","moment":"evening","bg":5},
-  {"text":"The day now ending taught you something: look for what it was.","category":"life_lessons","moment":"evening","bg":0},
-  {"text":"Before sleeping, forgive those who hurt you, for your own peace.","category":"life_lessons","moment":"evening","bg":1},
-  {"text":"Night erases grudges that serve no one.","category":"life_lessons","moment":"evening","bg":2},
-  {"text":"What you gave today expecting nothing in return will remain, long after the rest is forgotten.","category":"life_lessons","moment":"evening","bg":3},
-
-  {"text":"A joyful heart is good medicine, but a broken spirit dries the bones.","author":"Proverbs 17:22","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"Be anxious for nothing; bring your worries to prayer, and peace will guard you.","author":"Philippians 4:6-7","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"Those who wait on the Lord renew their strength like eagles taking flight.","author":"Isaiah 40:31","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"Love is patient, it does not seek its own interest.","author":"1 Corinthians 13","category":"biblical_wisdom","moment":"any","bg":1},
-  {"text":"Commit your path, and your plans will be established.","author":"Proverbs 16:3","category":"biblical_wisdom","moment":"any","bg":2},
-  {"text":"Fear nothing, for a faithful presence walks with you wherever you go.","author":"Joshua 1:9","category":"biblical_wisdom","moment":"any","bg":3},
-  {"text":"A grateful heart finds peace even in the middle of trials.","author":"1 Thessalonians 5:18","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"Wisdom begins with the humility to admit what you don't know.","author":"Proverbs 9:10","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"It is not by force, but by gentleness that a heart is won.","author":"Proverbs 15:1","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"Whatever is true, whatever is right, let your mind rest there.","author":"Philippians 4:8","category":"biblical_wisdom","moment":"any","bg":1},
-  {"text":"Faith gives substance to what is still hoped for and unseen.","author":"Hebrews 11:1","category":"biblical_wisdom","moment":"any","bg":2},
-  {"text":"A friend loves at all times, especially in hard days.","author":"Proverbs 17:17","category":"biblical_wisdom","moment":"any","bg":3},
-  {"text":"What is sown with patience is reaped in due season.","author":"Galatians 6:9","category":"biblical_wisdom","moment":"any","bg":4},
-  {"text":"Light shines brightest when the night is darkest.","author":"John 1:5","category":"biblical_wisdom","moment":"any","bg":5},
-  {"text":"Give thanks in all things, for every season has its purpose.","author":"Ecclesiastes","category":"biblical_wisdom","moment":"any","bg":0},
-  {"text":"Every morning, a new compassion renews itself, as faithful as the sunrise.","author":"Lamentations 3:22-23","category":"biblical_wisdom","moment":"morning","bg":1},
-  {"text":"This day was made to be lived with joy and gratitude.","author":"Psalm 118:24","category":"biblical_wisdom","moment":"morning","bg":2},
-  {"text":"Let your first act this morning be gratitude for the life you've been given.","author":"Psalm 92:2","category":"biblical_wisdom","moment":"morning","bg":3},
-  {"text":"Walk today with the quiet certainty that you are never alone.","author":"Deuteronomy 31:6","category":"biblical_wisdom","moment":"morning","bg":4},
-  {"text":"May your strength renew this morning like dew on the grass.","author":"Psalm 143:8","category":"biblical_wisdom","moment":"morning","bg":5},
-  {"text":"I lie down and sleep in peace, for a presence watches over me.","author":"Psalm 4:8","category":"biblical_wisdom","moment":"evening","bg":0},
-  {"text":"Hand your night over to good keeping, and rest will come more easily.","author":"Psalm 127:2","category":"biblical_wisdom","moment":"evening","bg":1},
-  {"text":"Tonight, set down the weight of the day; it wasn't meant to be carried into morning.","author":"Matthew 6:34","category":"biblical_wisdom","moment":"evening","bg":2},
-  {"text":"May the peace that surpasses all understanding guard your heart tonight.","author":"Philippians 4:7","category":"biblical_wisdom","moment":"evening","bg":3},
-  {"text":"Before sleeping, count the graces received rather than worries accumulated.","author":"Psalm 103","category":"biblical_wisdom","moment":"evening","bg":4}
+  {
+    "text": "Change always starts with a decision, no matter how small.",
+    "category": "development",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "You don't need to be perfect to move forward, only in motion.",
+    "category": "development",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Every skill you master today was once a struggle yesterday.",
+    "category": "development",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Growth means agreeing to feel uncomfortable a little more often.",
+    "category": "development",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Discipline is how you prove to yourself that your dreams matter.",
+    "category": "development",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "What you repeat every day becomes who you are tomorrow.",
+    "category": "development",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Your future self will thank you for the effort you put in now.",
+    "category": "development",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "A 1% improvement each day is enough to transform an entire life.",
+    "category": "development",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "Failure is only information about what needs adjusting.",
+    "category": "development",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Investing in yourself is the one asset that can never be stolen.",
+    "category": "development",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "It's not talent that makes the difference, it's consistency.",
+    "category": "development",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Learn a little every day, and in ten years you'll be unrecognizable.",
+    "category": "development",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "The habits you choose today shape the life you'll live tomorrow.",
+    "category": "development",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "Stepping outside your comfort zone is the entry price for any growth.",
+    "category": "development",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "You never really lose: either you win, or you learn.",
+    "category": "development",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "This morning, a new version of you begins to exist.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 0
+  },
+  {
+    "text": "Get up as if today could change everything, because it can.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 1
+  },
+  {
+    "text": "The world belongs to those who rise and move forward despite the fatigue.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 2
+  },
+  {
+    "text": "Every morning is a blank page: choose what you want to write on it.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 3
+  },
+  {
+    "text": "Today won't be perfect, but it can be one more step forward.",
+    "category": "development",
+    "moment": "morning",
+    "bg": 4
+  },
+  {
+    "text": "Tonight, give yourself credit for trying, even imperfectly.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 5
+  },
+  {
+    "text": "Rest is as much a part of progress as effort is.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 6
+  },
+  {
+    "text": "Leave the day behind you; tomorrow will continue what you started.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 7
+  },
+  {
+    "text": "A well-rested mind builds better days.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 8
+  },
+  {
+    "text": "You did what you could with what you knew: that's enough for tonight.",
+    "category": "development",
+    "moment": "evening",
+    "bg": 9
+  },
+  {
+    "text": "You don't have to be liked by everyone to have worth.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Your value doesn't depend on the opinion of those who don't truly know you.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Be as kind to yourself as you are to others.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "You deserve the same respect you so easily give to others.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Comparing yourself to others only dims your own light.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "You're allowed to be proud of your small wins.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Recognizing your own worth isn't arrogance.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Speaking harshly to yourself has never built a better version of you.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "You don't need others' approval to be enough.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "No one can define you better than you define yourself.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "You've survived 100% of your worst days: that's not nothing.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "Love yourself enough to set boundaries without guilt.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Your difference is a strength, not a flaw to fix.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "Self-respect begins when you stop apologizing for existing.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "You're not behind in life; you're simply on your own timeline.",
+    "category": "self_esteem",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Look in the mirror this morning and remember: you matter.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 10
+  },
+  {
+    "text": "Today, choose to speak to yourself like someone you love.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 11
+  },
+  {
+    "text": "You begin this day already worthy, with nothing to prove.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 12
+  },
+  {
+    "text": "No one else sees the world the way you do: that's precious.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 13
+  },
+  {
+    "text": "Stand up with the quiet certainty that you belong here.",
+    "category": "self_esteem",
+    "moment": "morning",
+    "bg": 14
+  },
+  {
+    "text": "Tonight, forgive yourself for mistakes you wouldn't repeat.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 0
+  },
+  {
+    "text": "You did your best today, and your best is enough.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 1
+  },
+  {
+    "text": "Be proud of the person you're slowly becoming.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 2
+  },
+  {
+    "text": "Night erases doubt; tomorrow, you'll begin again stronger.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 3
+  },
+  {
+    "text": "You are worth loving, even on the days you doubt yourself.",
+    "category": "self_esteem",
+    "moment": "evening",
+    "bg": 4
+  },
+  {
+    "text": "It's not what happens to you that matters, but what you make of it.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "You have power over your mind, not over outside events.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Don't seek for things to happen the way you want; wish for them to happen as they do.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "He who fears death will never truly enjoy life.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "The obstacle in the path becomes the path.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "True wealth consists in desiring little.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Master your judgments, and you master your inner peace.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "What depends on you deserves your energy; the rest deserves your detachment.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "A wise man carries all his riches within himself.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Virtue is the one good that can never be taken from you.",
+    "author": "Stoic thought",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Accept what you cannot change with the same calm as what you choose.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "It is not because things are difficult that we dare not; it is because we dare not that they are difficult.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Lost time is never recovered; use every moment with intention.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Peace of mind comes from giving up control over what isn't yours.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "As soon as you wake, ask yourself: what actually depends on me today?",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 5
+  },
+  {
+    "text": "Begin the day accepting it will hold obstacles, and they will make you stronger.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 6
+  },
+  {
+    "text": "Every morning is a chance to choose virtue over comfort.",
+    "author": "Stoic thought",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 7
+  },
+  {
+    "text": "Prepare your mind for difficulty, so nothing can catch you off guard.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 8
+  },
+  {
+    "text": "Today, act according to reason, not according to mood.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "morning",
+    "bg": 9
+  },
+  {
+    "text": "Tonight, examine your day without indulgence or excessive harshness.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 10
+  },
+  {
+    "text": "Evening peace comes from knowing you acted according to your values.",
+    "author": "Stoic thought",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 11
+  },
+  {
+    "text": "Let go of what you no longer control; sleep belongs to those who release their grip.",
+    "author": "Epictetus",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 12
+  },
+  {
+    "text": "A Stoic mind rests, knowing it did what depended on it.",
+    "author": "Marcus Aurelius",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 13
+  },
+  {
+    "text": "Before sleeping, ask what you learned, not what you failed at.",
+    "author": "Seneca",
+    "category": "stoicism",
+    "moment": "evening",
+    "bg": 14
+  },
+  {
+    "text": "You only ever reap what you took the time to sow.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "Patience turns obstacles into lessons.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "A lie may save you for a moment, a truth frees you forever.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "Generosity never impoverishes those who practice it sincerely.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Respect is given first, it isn't demanded.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "You recognize a friend by how they treat you when you have nothing to offer.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "True wealth is measured by what you can give without ruining yourself.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "Forgiveness frees the one who forgives more than the one forgiven.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "You learn more from failure than success, if you're willing to look.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Wisdom begins the day you stop needing to always be right.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "What you give from the heart always comes back, in some form.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "An uncomfortable truth beats a comforting lie.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Patience is a lesson life teaches those who refuse to listen the first time.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "You can't change people; you choose who you let into your life.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Time always reveals who was sincere.",
+    "category": "life_lessons",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Today, choose to be the person you'd want to meet on your path.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 0
+  },
+  {
+    "text": "Every day is a chance to correct yesterday's mistake.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 1
+  },
+  {
+    "text": "Sow today the kindness you'd like to harvest tomorrow.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 2
+  },
+  {
+    "text": "Start your day remembering everyone is fighting a battle you can't see.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 3
+  },
+  {
+    "text": "This morning, choose patience before you even need it.",
+    "category": "life_lessons",
+    "moment": "morning",
+    "bg": 4
+  },
+  {
+    "text": "Tonight, ask who you helped today, however modestly.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 5
+  },
+  {
+    "text": "The day now ending taught you something: look for what it was.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 6
+  },
+  {
+    "text": "Before sleeping, forgive those who hurt you, for your own peace.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 7
+  },
+  {
+    "text": "Night erases grudges that serve no one.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 8
+  },
+  {
+    "text": "What you gave today expecting nothing in return will remain, long after the rest is forgotten.",
+    "category": "life_lessons",
+    "moment": "evening",
+    "bg": 9
+  },
+  {
+    "text": "A joyful heart is good medicine, but a broken spirit dries the bones.",
+    "author": "Proverbs 17:22",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 10
+  },
+  {
+    "text": "Be anxious for nothing; bring your worries to prayer, and peace will guard you.",
+    "author": "Philippians 4:6-7",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 11
+  },
+  {
+    "text": "Those who wait on the Lord renew their strength like eagles taking flight.",
+    "author": "Isaiah 40:31",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 12
+  },
+  {
+    "text": "Love is patient, it does not seek its own interest.",
+    "author": "1 Corinthians 13",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 13
+  },
+  {
+    "text": "Commit your path, and your plans will be established.",
+    "author": "Proverbs 16:3",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 14
+  },
+  {
+    "text": "Fear nothing, for a faithful presence walks with you wherever you go.",
+    "author": "Joshua 1:9",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 0
+  },
+  {
+    "text": "A grateful heart finds peace even in the middle of trials.",
+    "author": "1 Thessalonians 5:18",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 1
+  },
+  {
+    "text": "Wisdom begins with the humility to admit what you don't know.",
+    "author": "Proverbs 9:10",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 2
+  },
+  {
+    "text": "It is not by force, but by gentleness that a heart is won.",
+    "author": "Proverbs 15:1",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 3
+  },
+  {
+    "text": "Whatever is true, whatever is right, let your mind rest there.",
+    "author": "Philippians 4:8",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 4
+  },
+  {
+    "text": "Faith gives substance to what is still hoped for and unseen.",
+    "author": "Hebrews 11:1",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 5
+  },
+  {
+    "text": "A friend loves at all times, especially in hard days.",
+    "author": "Proverbs 17:17",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 6
+  },
+  {
+    "text": "What is sown with patience is reaped in due season.",
+    "author": "Galatians 6:9",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 7
+  },
+  {
+    "text": "Light shines brightest when the night is darkest.",
+    "author": "John 1:5",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 8
+  },
+  {
+    "text": "Give thanks in all things, for every season has its purpose.",
+    "author": "Ecclesiastes",
+    "category": "biblical_wisdom",
+    "moment": "any",
+    "bg": 9
+  },
+  {
+    "text": "Every morning, a new compassion renews itself, as faithful as the sunrise.",
+    "author": "Lamentations 3:22-23",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 10
+  },
+  {
+    "text": "This day was made to be lived with joy and gratitude.",
+    "author": "Psalm 118:24",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 11
+  },
+  {
+    "text": "Let your first act this morning be gratitude for the life you've been given.",
+    "author": "Psalm 92:2",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 12
+  },
+  {
+    "text": "Walk today with the quiet certainty that you are never alone.",
+    "author": "Deuteronomy 31:6",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 13
+  },
+  {
+    "text": "May your strength renew this morning like dew on the grass.",
+    "author": "Psalm 143:8",
+    "category": "biblical_wisdom",
+    "moment": "morning",
+    "bg": 14
+  },
+  {
+    "text": "I lie down and sleep in peace, for a presence watches over me.",
+    "author": "Psalm 4:8",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 0
+  },
+  {
+    "text": "Hand your night over to good keeping, and rest will come more easily.",
+    "author": "Psalm 127:2",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 1
+  },
+  {
+    "text": "Tonight, set down the weight of the day; it wasn't meant to be carried into morning.",
+    "author": "Matthew 6:34",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 2
+  },
+  {
+    "text": "May the peace that surpasses all understanding guard your heart tonight.",
+    "author": "Philippians 4:7",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 3
+  },
+  {
+    "text": "Before sleeping, count the graces received rather than worries accumulated.",
+    "author": "Psalm 103",
+    "category": "biblical_wisdom",
+    "moment": "evening",
+    "bg": 4
+  }
 ]

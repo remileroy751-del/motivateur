@@ -45,7 +45,13 @@ class QuoteAlarmReceiver : BroadcastReceiver() {
                     ?: dao.getRandomQuote(prefs.category, prefs.language, QuoteMoment.ANY.key)
 
                 if (quote != null) {
-                    showFullScreenNotification(context, slot, quote.id, quote.text)
+                    // On ne force plus l'affichage par-dessus le verrouillage :
+                    // on marque la citation comme "en attente" et on montre une notification simple.
+                    // La carte de citation ne s'affichera qu'au moment où le téléphone sera réellement déverrouillé
+                    // (voir UnlockReceiver, déclenché par ACTION_USER_PRESENT).
+                    prefs.pendingQuoteId = quote.id
+                    prefs.pendingNotificationId = slot.requestCode
+                    showPendingNotification(context, slot, quote.id, quote.text)
                 }
 
                 // Reprogrammer ce créneau pour le lendemain
@@ -58,15 +64,21 @@ class QuoteAlarmReceiver : BroadcastReceiver() {
         }
     }
 
-    private fun showFullScreenNotification(context: Context, slot: TimeSlot, quoteId: Long, text: String) {
-        val fullScreenIntent = Intent(context, QuoteDisplayActivity::class.java).apply {
+    /**
+     * Affiche une notification "en attente" : elle apparaît normalement (y compris sur l'écran
+     * verrouillé si l'utilisateur l'autorise dans ses réglages système), mais ne force PAS
+     * l'ouverture de la carte de citation tant que le téléphone n'est pas réellement déverrouillé.
+     * Un appui manuel sur la notification ouvre quand même la citation immédiatement.
+     */
+    private fun showPendingNotification(context: Context, slot: TimeSlot, quoteId: Long, text: String) {
+        val openIntent = Intent(context, QuoteDisplayActivity::class.java).apply {
             putExtra(EXTRA_QUOTE_ID, quoteId)
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or
                     Intent.FLAG_ACTIVITY_CLEAR_TOP or
                     Intent.FLAG_ACTIVITY_SINGLE_TOP
         }
-        val fullScreenPendingIntent = PendingIntent.getActivity(
-            context, slot.requestCode, fullScreenIntent,
+        val contentPendingIntent = PendingIntent.getActivity(
+            context, slot.requestCode, openIntent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
 
@@ -82,10 +94,9 @@ class QuoteAlarmReceiver : BroadcastReceiver() {
             .setContentText(text)
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .setCategory(NotificationCompat.CATEGORY_ALARM)
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
-            .setFullScreenIntent(fullScreenPendingIntent, true)
-            .setContentIntent(fullScreenPendingIntent)
+            .setContentIntent(contentPendingIntent)
             .setAutoCancel(true)
             .build()
 
